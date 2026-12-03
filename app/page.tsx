@@ -21,6 +21,7 @@ import {
   miArchiveUrl,
 } from "@/lib/site";
 import { CoupangCard } from "@/components/CoupangCard";
+import { TrafficSignalPromo } from "@/components/TrafficSignalPromo";
 
 export const metadata: Metadata = pageMetadata({
   title: SITE_NAME,
@@ -164,6 +165,7 @@ export default function HomePage() {
             </a>
           ))}
         </div>
+        <TrafficSignalPromo variant="card" />
       </section>
     </div>
   );
